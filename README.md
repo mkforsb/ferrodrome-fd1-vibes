@@ -7,9 +7,9 @@ stamping press, a turbine, a grinder, a welder, a steam vent), then draw on
 each machine's row the steps where it runs. When a period starts the machine
 spins up; when it ends, it runs down.
 
-A sibling of [Xenokussion XK-1](https://github.com/mkforsb/xenokussion-xk1-slop),
-[Palmkussion PK-1](https://github.com/mkforsb/palmkussion-pk1-slop) and
-[Xenopalm XP-1](https://github.com/mkforsb/xenopalm-xp1-slop), with the same
+A sibling of [Xenokussion XK-1](https://github.com/mkforsb/xenokussion-xk1-vibes),
+[Palmkussion PK-1](https://github.com/mkforsb/palmkussion-pk1-vibes) and
+[Xenopalm XP-1](https://github.com/mkforsb/xenopalm-xp1-vibes), with the same
 architecture: a dependency-free DSP crate, a C-ABI wasm worklet, and a Dioxus
 panel for the web and the Linux desktop.
 
